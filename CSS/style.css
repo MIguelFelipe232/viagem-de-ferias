@@ -1,0 +1,39 @@
+h1{
+    border-style: solid;
+    color: rgb(5, 5, 173);
+    background-color: aqua;
+    border-top: aqua;
+    border-top-style: hidden;
+    margin-top: 0px;
+    text-align: center;
+}
+.navega{
+    border-style: solid;
+    color: rgb(5, 5, 173);
+    background-color: aqua;
+    border-bottom: aqua;
+    border-bottom-style: hidden;
+    margin-bottom: 0px;
+}
+h2{
+    text-align: center;
+}
+.image{
+    display: grid;
+    place-content: center;
+}
+.imgPag{
+    width: 700px;
+    height: 400px;
+}
+.corpo{
+    padding: 40px;
+}
+.item{
+    display: flex;
+    align-items: flex-start;
+}
+.imgIndex{
+    width: 300px;
+    height: 200px;
+}
